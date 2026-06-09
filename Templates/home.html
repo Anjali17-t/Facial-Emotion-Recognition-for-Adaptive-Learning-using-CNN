@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Classroom Emotion Detection</title>
+</head>
+<body>
+    <h1>Live Emotion Recognition</h1>
+
+    <!-- Live webcam feed -->
+    <img src="{% url 'live_classroom' %}" width="640" height="480">
+
+    <!-- End session button -->
+    <form method="POST" action="{% url 'end_session' %}">
+        {% csrf_token %}
+        <button type="submit">End Session</button>
+    </form>
+</body>
+</html>

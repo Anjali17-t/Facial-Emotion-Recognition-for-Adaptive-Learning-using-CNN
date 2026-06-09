@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Session Summary</title>
+</head>
+<body>
+    <h1>Classroom Session Summary</h1>
+
+    {% if message %}
+        <p>{{ message }}</p>
+    {% else %}
+        <p><strong>Dominant Emotion:</strong> {{ dominant_emotion }}</p>
+        <p><strong>Engagement Score:</strong> {{ engagement_score }}</p>
+        <p><strong>Recommended Action:</strong> {{ recommendation }}</p>
+    {% endif %}
+
+    <a href="{% url 'home' %}">Back to Home</a>
+</body>
+</html>
